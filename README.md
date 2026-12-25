@@ -20,7 +20,7 @@
 
 | 文件 | 字节数 | SHA-256 |
 | --- | ---: | --- |
-| `xMonitor-portable-v1.12.2.zip`（便携版） | 1,168,327 | `a548e7aade754157468a9e4870678ec8afba75f91439a5a3bbe2c94690961fab` |
+| `xMonitor-portable-v1.12.2.zip`（便携版） | 1,168,327 | `97650c4c6edf0f14d3cd8c475af5c6343c8d3176129dace9f20ac68db89f059c` |
 | 包内 `xMonitor.exe` | 1,459,712 | `b8cc26e4d455192f3c5b3fda13e4750f98125818e02d2f8f2b97357fe80d3762` |
 
 ## 安装与使用
